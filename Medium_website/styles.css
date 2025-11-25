@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', 'Times New Roman', Times, serif;
+  background: #f8f7f4;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 48px 12px 48px;
+  border-bottom: 1px solid #e0ddd7;
+  background: #f8f7f4;
+}
+.logo {
+  font-weight: bold;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+.top-links a {
+  margin: 0 18px;
+  text-decoration: none;
+  color: #111;
+  font-size: 1rem;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+.get-started {
+  background: #191919;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 1rem;
+  margin-left: 18px;
+}
+.main-content {
+  display: flex;
+  min-height: 70vh;
+  max-width: 1200px;
+  margin: 60px auto 0 auto;
+  background: #f8f7f4;
+}
+.left-content {
+  flex: 1;
+  padding: 48px 24px 48px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.left-content h1 {
+  font-size: 3.5rem;
+  margin: 0 0 30px 0;
+  letter-spacing: -2px;
+  color: #111;
+}
+.left-content p {
+  font-size: 1.35rem;
+  color: #444;
+  margin-bottom: 40px;
+}
+.start-reading {
+  background: #111;
+  color: #fff;
+  padding: 16px 34px;
+  font-size: 1.1rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+}
+.right-image {
+  flex: 1;
+  min-width: 330px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.img-placeholder {
+  width: 320px;
+  height: 320px;
+  background: #e2e1dd;
+  border: 2px dashed #b5b5b5;
+  color: #888;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  border-radius: 12px;
+}
+@media (max-width: 900px) {
+  .main-content { flex-direction: column; }
+  .left-content, .right-image {
+    padding: 28px 14px;
+    justify-content: center;
+    align-items: center;
+  }
+  .left-content h1 { font-size: 2.1rem; }
+  .img-placeholder { width: 210px; height: 210px; font-size: 1rem; }
+}
+@media (max-width: 500px) {
+  .logo { font-size: 1.3rem; }
+  .main-content { margin: 32px auto 0 auto; }
+  .left-content h1 { font-size: 1.1rem; }
+  .img-placeholder { width: 110px; height: 110px; font-size: 0.8rem; }
+  .site-header {padding: 14px 8px 9px 10px;}
+}
